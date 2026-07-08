@@ -957,8 +957,8 @@ function Demo() {
 
   // Replace VIDEO_ID with real YouTube or Loom video ID
   // Example YouTube: "dQw4w9WgXcQ"  |  Loom: full URL embed
-  const VIDEO_EMBED_URL = "https://www.youtube.com/embed/9BUdy-Njb1U?autoplay=1&rel=0&modestbranding=1";
-  const VIDEO_THUMB = "https://img.youtube.com/vi/9BUdy-Njb1U/maxresdefault.jpg";
+  const VIDEO_EMBED_URL = "https://www.youtube.com/embed/peH5mTit2qI?autoplay=1&rel=0&modestbranding=1";
+  const VIDEO_THUMB = "https://img.youtube.com/vi/peH5mTit2qI/maxresdefault.jpg";
 
   return (
     <section id="az-demo" style={{ background: "var(--az-bg-alt)", padding: "96px 24px", position: "relative", overflow: "hidden" }}>
